@@ -80,4 +80,4 @@
 
 另外端口没有开放提示-英文 ：“> telnet: Unable to connect to remote host: Connection refused”
 
-由于本文 [再大力](http://my.tv.sohu.com/us/63315390/63478677.shtml) 的用到 [百度搜索引擎](https://www.baidu.com/) [百度一下~你就知道](https://zhidao.baidu.com/) [百度百科](https://baike.baidu.com/) 等 特别鸣谢[百度](http://weibo.com/baiduguanfang)一直以来为中国网名做出的共享！~
+由于本文 [再大力](http://my.tv.sohu.com/us/63315390/63478677.shtml) 的用到 [百度搜索引擎](https://www.baidu.com/) [百度一下~你就知道](https://zhidao.baidu.com/) [百度百科](https://baike.baidu.com/) 等 特别鸣谢[百度](http://weibo.com/baiduguanfang)一直以来为中国网名做出的贡献！~
