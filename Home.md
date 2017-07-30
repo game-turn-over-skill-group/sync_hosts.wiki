@@ -10,6 +10,7 @@
 确定ping通过后 电脑用户重开下软件确保 IP和域名 和修改的一样了 
 
 手机用户可以在sync设置里点击切换一下网络数据的开关(wifi最后为关 数据4G最后为开)有时候VPN开的慢需要重开软件
+
 ![sync数据开关](http://storage1.imgchr.com/APF58.png)
 
 如果地方运营商ping不通 请进Q群591317636反馈    如果IP不对说明hosts没改对 或 未知错误 请 [反馈](https://jq.qq.com/?_wv=1027&k=4C7cqCJ)
@@ -76,7 +77,7 @@
 
 官方的conf配置中会看到 上面的这些IP和端口 目前hosts修改的conf是我们自己搭建的tracker服务器做转发过去的
 
-国内无法连接只好用服务器做中转  正常是：我们→官方服务器  现在是：我们→自建→官方服务器
+国内无法连接只好用服务器做中转  正常是：我们→官方服务器     现在是：我们→自建→官方服务器
 
 另外端口没有开放提示-英文 ：“> telnet: Unable to connect to remote host: Connection refused”
 
