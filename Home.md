@@ -9,8 +9,8 @@
 
 确定ping通过后 电脑用户重开下软件确保 IP和域名 和修改的一样了 
 
-手机用户可以在sync设置里点击切换一下网络数据的开关(wifi最后为关 数据4G最后为开)虽然wifi下 开也不影响 但避免异常使用还是关吧
-![sync数据开关](http://storage1.imgchr.com/khTvd.png)
+手机用户可以在sync设置里点击切换一下网络数据的开关(wifi最后为关 数据4G最后为开)有时候VPN开的慢需要重开软件
+![sync数据开关](http://storage1.imgchr.com/APF58.png)
 
 如果地方运营商ping不通 请进Q群591317636反馈    如果IP不对说明hosts没改对 或 未知错误 请 [反馈](https://jq.qq.com/?_wv=1027&k=4C7cqCJ)
 
